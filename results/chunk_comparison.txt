@@ -1,0 +1,192 @@
+
+========== CHUNK SIZE: 80 ==========
+Total chunks: 121
+
+Question: How is sound produced by a school bell?
+Top score: 0.715
+Keyword evidence: True
+
+Question: What happens when you pluck a stretched rubber band?
+Top score: 0.691
+Keyword evidence: True
+
+Question: How do we produce voice?
+Top score: 0.78
+Keyword evidence: True
+
+Question: Which part of a sitar or drum vibrates?
+Top score: 0.659
+Keyword evidence: False
+Retrieved context: vibration means a kind of rapid to and fro motion of an object. the sound of the human voice is produced due to vibrations in the vocal cords. when a bird flaps its wings, do you hear any sound? think how the buzzing sound accompanying a bee is produced. a stretched rubber band when plucked vibrates and produces sound. if you have never done this, then do it and observe the vibration of the stretched rubber band. activity _____________11.3 • make a list of different types of musical instruments and discuss with your friends which part of the instrument vibrates to produce sound. if you have never done this, then do it and observe the vibration of the stretched rubber band. activity _____________11.3 • make a list of different types of musical instruments and discuss with your friends which part of the instrument vibrates to produce sound. how many times you are beating the drum in unit time is called the frequency of your beating the drum. we know that when sound is propagated through a medium, the density of the medium oscillates between a maximum value and a minimum value. the change in density from the maximum value to the minimum value, then again to the maximum value, makes one complete oscillation. the number of such oscillations per unit time is the frequency of the sound wave. 11.2:  one of the prongs of the vibrating tuning fork touching the water surface. fig. 11.3: both the prongs of the vibrating tuning fork dipped in water from the above activities what do you conclude? can you produce sound without a vibrating object? in the above activities we have produced sound by striking the tuning fork. we can also produce sound by plucking, scratching, rubbing, blowing or shaking different objects. as per the above activities what do we do to the objects?
+
+Question: What are compression and rarefaction?
+Top score: 0.808
+Keyword evidence: True
+
+Question: What is an echo and when do we hear it?
+Top score: 0.808
+Keyword evidence: True
+
+Question: What is the speed of sound in air at 0 degrees Celsius?
+Top score: 0.805
+Keyword evidence: True
+
+Question: What is amplitude?
+Top score: 0.707
+Keyword evidence: True
+
+Question: What determines the pitch of sound?
+Top score: 0.837
+Keyword evidence: True
+
+Question: How are frequency and time period related?
+Top score: 0.787
+Keyword evidence: True
+
+Question: How is ultrasound used for cleaning?
+Top score: 0.834
+Keyword evidence: True
+
+Question: What is the audible frequency range for humans?
+Top score: 0.895
+Keyword evidence: True
+
+Question: In which state of matter does sound generally travel fastest?
+Top score: 0.81
+Keyword evidence: True
+
+Question: What vibrates in a guitar to produce sound?
+Top score: 0.793
+Keyword evidence: False
+Retrieved context: vibration means a kind of rapid to and fro motion of an object. the sound of the human voice is produced due to vibrations in the vocal cords. when a bird flaps its wings, do you hear any sound? think how the buzzing sound accompanying a bee is produced. a stretched rubber band when plucked vibrates and produces sound. if you have never done this, then do it and observe the vibration of the stretched rubber band. activity _____________11.3 • make a list of different types of musical instruments and discuss with your friends which part of the instrument vibrates to produce sound. in the above activities we have produced sound by striking the tuning fork. we can also produce sound by plucking, scratching, rubbing, blowing or shaking different objects. as per the above activities what do we do to the objects? we set the objects vibrating and produce sound. vibration means a kind of rapid to and fro motion of an object. the sound of the human voice is produced due to vibrations in the vocal cords. when a bird flaps its wings, do you hear any sound? 11.2:  one of the prongs of the vibrating tuning fork touching the water surface. fig. 11.3: both the prongs of the vibrating tuning fork dipped in water from the above activities what do you conclude? can you produce sound without a vibrating object? in the above activities we have produced sound by striking the tuning fork. we can also produce sound by plucking, scratching, rubbing, blowing or shaking different objects. as per the above activities what do we do to the objects? sound is produced by vibrating objects. the matter or substance through which sound is transmitted is called a medium. it can be solid, liquid or gas. sound moves through a medium from the point of generation to the listener. when an object vibrates, it sets the particles of the medium around it vibrating. the particles do not travel all the way from the vibrating object to the ear. a particle of the medium in contact with the vibrating object is first displaced from its equilibrium position.
+
+Total chunks: 121
+Keyword evidence: 12/14
+
+========== CHUNK SIZE: 140 ==========
+Total chunks: 55
+
+Question: How is sound produced by a school bell?
+Top score: 0.713
+Keyword evidence: True
+
+Question: What happens when you pluck a stretched rubber band?
+Top score: 0.708
+Keyword evidence: True
+
+Question: How do we produce voice?
+Top score: 0.732
+Keyword evidence: True
+
+Question: Which part of a sitar or drum vibrates?
+Top score: 0.654
+Keyword evidence: False
+Retrieved context: think how the buzzing sound accompanying a bee is produced. a stretched rubber band when plucked vibrates and produces sound. if you have never done this, then do it and observe the vibration of the stretched rubber band. activity _____________11.3 • make a list of different types of musical instruments and discuss with your friends which part of the instrument vibrates to produce sound. how many times you are beating the drum in unit time is called the frequency of your beating the drum. we know that when sound is propagated through a medium, the density of the medium oscillates between a maximum value and a minimum value. the change in density from the maximum value to the minimum value, then again to the maximum value, makes one complete oscillation. the number of such oscillations per unit time is the frequency of the sound wave. if we can count the number of the compressions or rarefactions that cross us per unit time, we will get the frequency of the sound wave. it is usually represented by n (greek letter, nu). its si unit is hertz (symbol, hz). the time taken by two consecutive compressions or rarefactions to cross a fixed point is called the time period of the wave. 11.3: both the prongs of the vibrating tuning fork dipped in water from the above activities what do you conclude? can you produce sound without a vibrating object? in the above activities we have produced sound by striking the tuning fork. we can also produce sound by plucking, scratching, rubbing, blowing or shaking different objects. as per the above activities what do we do to the objects? we set the objects vibrating and produce sound. vibration means a kind of rapid to and fro motion of an object. the sound of the human voice is produced due to vibrations in the vocal cords. when a bird flaps its wings, do you hear any sound? think how the buzzing sound accompanying a bee is produced. a stretched rubber band when plucked vibrates and produces sound. if you have never done this, then do it and observe the vibration of the stretched rubber band. 11.1). • observe what happens and discuss with your friends. fig. 11.1: vibrating tuning fork just touching the suspended table tennis ball. activity _____________11.2 • fill water in a beaker or a glass up to the brim. gently touch the water surface with one of the prongs of the vibrating tuning fork, as shown in fig. 11.2. • next dip the prongs of the vibrating tuning fork in water, as shown in fig. 11.3. • observe what happens in both the cases. • discuss with your friends why this happens. fig. 11.2:  one of the prongs of the vibrating tuning fork touching the water surface. fig. 11.3: both the prongs of the vibrating tuning fork dipped in water from the above activities what do you conclude? can you produce sound without a vibrating object? in the above activities we have produced sound by striking the tuning fork.
+
+Question: What are compression and rarefaction?
+Top score: 0.805
+Keyword evidence: True
+
+Question: What is an echo and when do we hear it?
+Top score: 0.794
+Keyword evidence: True
+
+Question: What is the speed of sound in air at 0 degrees Celsius?
+Top score: 0.795
+Keyword evidence: True
+
+Question: What is amplitude?
+Top score: 0.708
+Keyword evidence: True
+
+Question: What determines the pitch of sound?
+Top score: 0.828
+Keyword evidence: True
+
+Question: How are frequency and time period related?
+Top score: 0.781
+Keyword evidence: True
+
+Question: How is ultrasound used for cleaning?
+Top score: 0.811
+Keyword evidence: True
+
+Question: What is the audible frequency range for humans?
+Top score: 0.88
+Keyword evidence: True
+
+Question: In which state of matter does sound generally travel fastest?
+Top score: 0.804
+Keyword evidence: True
+
+Question: What vibrates in a guitar to produce sound?
+Top score: 0.785
+Keyword evidence: False
+Retrieved context: think how the buzzing sound accompanying a bee is produced. a stretched rubber band when plucked vibrates and produces sound. if you have never done this, then do it and observe the vibration of the stretched rubber band. activity _____________11.3 • make a list of different types of musical instruments and discuss with your friends which part of the instrument vibrates to produce sound. 11.3: both the prongs of the vibrating tuning fork dipped in water from the above activities what do you conclude? can you produce sound without a vibrating object? in the above activities we have produced sound by striking the tuning fork. we can also produce sound by plucking, scratching, rubbing, blowing or shaking different objects. as per the above activities what do we do to the objects? we set the objects vibrating and produce sound. vibration means a kind of rapid to and fro motion of an object. the sound of the human voice is produced due to vibrations in the vocal cords. when a bird flaps its wings, do you hear any sound? think how the buzzing sound accompanying a bee is produced. a stretched rubber band when plucked vibrates and produces sound. if you have never done this, then do it and observe the vibration of the stretched rubber band. sound is produced by vibrating objects. the matter or substance through which sound is transmitted is called a medium. it can be solid, liquid or gas. sound moves through a medium from the point of generation to the listener. when an object vibrates, it sets the particles of the medium around it vibrating. the particles do not travel all the way from the vibrating object to the ear. a particle of the medium in contact with the vibrating object is first displaced from its equilibrium position. it then exerts a force on the adjacent particle. as a result of which the adjacent particle gets displaced from its position of rest. after displacing the adjacent particle the first particle comes back to its original position. this process continues in the medium till the sound reaches your ear. the disturbance created by a source of  sound in the medium travels through the medium and not the particles of the medium. 11.1). • observe what happens and discuss with your friends. fig. 11.1: vibrating tuning fork just touching the suspended table tennis ball. activity _____________11.2 • fill water in a beaker or a glass up to the brim. gently touch the water surface with one of the prongs of the vibrating tuning fork, as shown in fig. 11.2. • next dip the prongs of the vibrating tuning fork in water, as shown in fig. 11.3. • observe what happens in both the cases. • discuss with your friends why this happens. fig. 11.2:  one of the prongs of the vibrating tuning fork touching the water surface. fig. 11.3: both the prongs of the vibrating tuning fork dipped in water from the above activities what do you conclude? can you produce sound without a vibrating object? in the above activities we have produced sound by striking the tuning fork.
+
+Total chunks: 55
+Keyword evidence: 12/14
+
+========== CHUNK SIZE: 250 ==========
+Total chunks: 29
+
+Question: How is sound produced by a school bell?
+Top score: 0.712
+Keyword evidence: True
+
+Question: What happens when you pluck a stretched rubber band?
+Top score: 0.617
+Keyword evidence: True
+
+Question: How do we produce voice?
+Top score: 0.73
+Keyword evidence: True
+
+Question: Which part of a sitar or drum vibrates?
+Top score: 0.621
+Keyword evidence: False
+Retrieved context: 11.3: both the prongs of the vibrating tuning fork dipped in water from the above activities what do you conclude? can you produce sound without a vibrating object? in the above activities we have produced sound by striking the tuning fork. we can also produce sound by plucking, scratching, rubbing, blowing or shaking different objects. as per the above activities what do we do to the objects? we set the objects vibrating and produce sound. vibration means a kind of rapid to and fro motion of an object. the sound of the human voice is produced due to vibrations in the vocal cords. when a bird flaps its wings, do you hear any sound? think how the buzzing sound accompanying a bee is produced. a stretched rubber band when plucked vibrates and produces sound. if you have never done this, then do it and observe the vibration of the stretched rubber band. activity _____________11.3 • make a list of different types of musical instruments and discuss with your friends which part of the instrument vibrates to produce sound. of sound 1. megaphones or loudhailers, horns, musical instruments such as trumpets and shehanais, are all designed to send sound in a particular direction without spreading it in all directions, as shown in fig 11.10. megaphone horn fig 11.10:  a megaphone and a horn. in these instruments, a tube followed by a conical opening reflects sound successively to guide most of the sound waves from the source in the forward direction towards the audience. 2. stethoscope is a medical instrument used for listening to sounds produced within the body, mainly in the heart or lungs. in stethoscopes the sound of the patient’s heartbeat reaches the doctor’s ears by multiple reflection of sound, as shown in fig.11.11. fig.11.11: stethoscope 3. generally the ceilings of concert halls, conference halls and cinema halls are curved so that sound after reflection reaches all corners of the hall, as shown in fig 11.12. sometimes a curved soundboard may be placed behind the stage so that the sound, after reflecting from the sound board, spreads evenly across the width of the hall (fig 11.13). fig. 11.12: curved ceiling of a conference hall. fig. 11.13: sound board used in a big hall. uestion q 1. why are the ceilings of concert halls curved? activity _____________11.1 • take a tuning fork and set it vibrating by striking its prong on a rubber pad. bring it near your ear. • do you hear any sound? • touch one of the prongs of the vibrating tuning fork with your finger and share your experience with your friends. • now, suspend a table tennis ball or a small plastic ball by a thread from a support [take a big needle and a thread, put a knot at one end of the thread, and then with the help of the needle pass the thread through the ball]. touch the ball gently with the prong of a vibrating tuning fork (fig. 11.1). • observe what happens and discuss with your friends. fig. 11.1: vibrating tuning fork just touching the suspended table tennis ball. activity _____________11.2 • fill water in a beaker or a glass up to the brim. gently touch the water surface with one of the prongs of the vibrating tuning fork, as shown in fig. 11.2. • next dip the prongs of the vibrating tuning fork in water, as shown in fig. 11.3. • observe what happens in both the cases. • discuss with your friends why this happens. fig. 11.2:  one of the prongs of the vibrating tuning fork touching the water surface. fig. 11.3: both the prongs of the vibrating tuning fork dipped in water from the above activities what do you conclude? can you produce sound without a vibrating object? in the above activities we have produced sound by striking the tuning fork. if we shout or clap near a suitable reflecting object such as a tall building or a mountain,we will hear the same sound again a little  later. this sound which we hear is called an echo. the sensation of sound persists in our brain for about 0.1 s. to hear a distinct echo the time interval between the original sound and the reflected one must be  at least 0.1s. if we take the speed of sound to be 344 m/s at a given temperature, say at 22 ºc in air, the sound must go to the obstacle and reach back the ear of the listener on reflection after 0.1s. hence, the total distance covered by the sound from the point of generation to the reflecting surface and back should be at least (344 m/s) × 0.1 s = 34.4 m. thus, for hearing distinct echoes, the minimum distance of the obstacle from the source of sound must be half of this distance, that is, 17.2 m. this distance will change with the temperature of air. echoes may be heard more than once due to successive or multiple reflections. the rolling of thunder is due to the successive reflections of the sound from a number of reflecting surfaces, such as the clouds and the land.
+
+Question: What are compression and rarefaction?
+Top score: 0.673
+Keyword evidence: True
+
+Question: What is an echo and when do we hear it?
+Top score: 0.792
+Keyword evidence: True
+
+Question: What is the speed of sound in air at 0 degrees Celsius?
+Top score: 0.764
+Keyword evidence: True
+
+Question: What is amplitude?
+Top score: 0.699
+Keyword evidence: True
+
+Question: What determines the pitch of sound?
+Top score: 0.802
+Keyword evidence: True
+
+Question: How are frequency and time period related?
+Top score: 0.775
+Keyword evidence: True
+
+Question: How is ultrasound used for cleaning?
+Top score: 0.797
+Keyword evidence: True
+
+Question: What is the audible frequency range for humans?
+Top score: 0.876
+Keyword evidence: True
+
+Question: In which state of matter does sound generally travel fastest?
+Top score: 0.817
+Keyword evidence: True
+
+Question: What vibrates in a guitar to produce sound?
+Top score: 0.785
+Keyword evidence: False
+Retrieved context: 11.3: both the prongs of the vibrating tuning fork dipped in water from the above activities what do you conclude? can you produce sound without a vibrating object? in the above activities we have produced sound by striking the tuning fork. we can also produce sound by plucking, scratching, rubbing, blowing or shaking different objects. as per the above activities what do we do to the objects? we set the objects vibrating and produce sound. vibration means a kind of rapid to and fro motion of an object. the sound of the human voice is produced due to vibrations in the vocal cords. when a bird flaps its wings, do you hear any sound? think how the buzzing sound accompanying a bee is produced. a stretched rubber band when plucked vibrates and produces sound. if you have never done this, then do it and observe the vibration of the stretched rubber band. activity _____________11.3 • make a list of different types of musical instruments and discuss with your friends which part of the instrument vibrates to produce sound. sound is produced by vibrating objects. the matter or substance through which sound is transmitted is called a medium. it can be solid, liquid or gas. sound moves through a medium from the point of generation to the listener. when an object vibrates, it sets the particles of the medium around it vibrating. the particles do not travel all the way from the vibrating object to the ear. a particle of the medium in contact with the vibrating object is first displaced from its equilibrium position. it then exerts a force on the adjacent particle. as a result of which the adjacent particle gets displaced from its position of rest. after displacing the adjacent particle the first particle comes back to its original position. this process continues in the medium till the sound reaches your ear. the disturbance created by a source of  sound in the medium travels through the medium and not the particles of the medium. a wave is a disturbance that moves through a medium when the particles of the medium set neighbouring particles into motion. they in turn produce similar motion in others. the particles of the medium do not move forward themselves, but the disturbance is carried forward. this is what happens during propagation of sound in a medium, hence sound can be visualised as a wave. sound waves are characterised by the motion of particles in the medium and are called mechanical waves. air is the most common medium through which sound travels. when a vibrating object moves forward, it pushes and compresses the air in front of it creating a region of high pressure. activity _____________11.1 • take a tuning fork and set it vibrating by striking its prong on a rubber pad. bring it near your ear. • do you hear any sound? • touch one of the prongs of the vibrating tuning fork with your finger and share your experience with your friends. • now, suspend a table tennis ball or a small plastic ball by a thread from a support [take a big needle and a thread, put a knot at one end of the thread, and then with the help of the needle pass the thread through the ball]. touch the ball gently with the prong of a vibrating tuning fork (fig. 11.1). • observe what happens and discuss with your friends. fig. 11.1: vibrating tuning fork just touching the suspended table tennis ball. activity _____________11.2 • fill water in a beaker or a glass up to the brim. gently touch the water surface with one of the prongs of the vibrating tuning fork, as shown in fig. 11.2. • next dip the prongs of the vibrating tuning fork in water, as shown in fig. 11.3. • observe what happens in both the cases. • discuss with your friends why this happens. fig. 11.2:  one of the prongs of the vibrating tuning fork touching the water surface. fig. 11.3: both the prongs of the vibrating tuning fork dipped in water from the above activities what do you conclude? can you produce sound without a vibrating object? in the above activities we have produced sound by striking the tuning fork. air is the most common medium through which sound travels. when a vibrating object moves forward, it pushes and compresses the air in front of it creating a region of high pressure. this region is called a compression (c), as shown in fig. 11.4. this compression starts to move away from the vibrating object. when the vibrating object moves backwards, it creates a region of low pressure called rarefaction (r), as shown in fig. 11.4. as the object moves back and forth rapidly, a series of compressions and rarefactions is created in the air. these make the sound wave that fig. 11.4: a vibrating object creating a series of compressions (c) and rarefactions (r) in the medium. propagates through the medium. compression is the region of high pressure and rarefaction is the region of low pressure. pressure is related to the number of particles of a medium in a given volume. more density of the particles in the medium gives more pressure and vice versa. thus, propagation of sound can be visualised as propagation of density variations or pressure variations in the medium. uestion q 1. how does the sound produced by a vibrating object in a medium reach your ear? 2. explain how sound is produced by your school bell. 3. why are sound waves called mechanical waves? 4. suppose you and your friend are on the moon. will you be able to hear any sound produced by your friend?
+
+Total chunks: 29
+Keyword evidence: 12/14
