@@ -46,6 +46,12 @@ ai-tutor/
 │   ├── eval.py
 │   ├── compare_chunks.py
 │   └── test_api.py
+├── results/
+│   ├── baseline_results.txt
+│   ├── calibrated_results.txt
+│   ├── chunk_comparison.txt
+│   ├── tuned_image_results.txt
+│   └── tuned_text_results.txt
 ├── static/
 │   ├── images/
 │   └── index.html
